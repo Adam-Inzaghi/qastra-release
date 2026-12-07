@@ -1,4 +1,4 @@
 :HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
 :HL["/qastra-release/qastra-icon.svg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"MER5uAyA22_FOee215nYt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wPGXfdpRaIJU4EL8M42sx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

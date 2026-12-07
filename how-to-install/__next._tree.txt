@@ -2,4 +2,4 @@
 :HL["/qastra-release/qastra-icon.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"how-to-install","h":96,"c":"$Q2"}]]
-0:{"b":"MER5uAyA22_FOee215nYt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wPGXfdpRaIJU4EL8M42sx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
