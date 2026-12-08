@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:"/qastra-release/_next/static/chunks/08mika-44sn50.js"
+3:"/qastra-release/_next/static/chunks/341b1kjo5od6-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+11:I[68545,["$2","$3"],"default"]
+23:"ViewportBoundary"
+24:I[97367,["$2"],"$23"]
+25:"MetadataBoundary"
+26:I[97367,["$2"],"$25"]
+27:"$Sreact.suspense"
+28:I[27201,["$2"],"IconMark"]
+:HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
+:HL["/qastra-release/qastra-icon.svg","image"]
+:HL["/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","style"]
+8:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"docs","lang":"en","children":[["$","div",null,{"className":"docs-top","children":["$","div",null,{"className":"container docs-topbar","children":[["$","$L4",null,{"href":"/docs/en/","className":"docs-brand","children":"Documentation"}],["$","$L11",null,{"lang":"en","placeholder":"Search the docs…","noResults":"No results for"}],["$","$L4",null,{"className":"docs-lang","href":"/docs/id/objects/","hrefLang":"id","children":"Bahasa Indonesia"}]]}]}],["$","div",null,{"className":"container docs-grid","children":[["$","nav",null,{"className":"docs-nav","aria-label":"Documentation","children":[["$","div","Getting started",{"children":[["$","p",null,{"children":"Getting started"}],[["$","$L4","introduction",{"href":"/docs/en/introduction/","children":"Introduction"}],["$","$L4","installation",{"href":"/docs/en/installation/","children":"Installation"}],["$","$L4","quick-start",{"href":"/docs/en/quick-start/","children":"Quick start"}]]]}],["$","div","Building tests",{"children":["$L12",["$L13","$L14","$L15","$L16","$L17","$L18","$L19"]]}],"$L1a","$L1b","$L1c","$L1d"]}],"$L1e","$L1f"]}]]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"objects","s":["search.json"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$d","s":"$8"},"c":"$Q10"}]]
+b:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","precedence":"next"}]],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":null,"s":"$8"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","precedence":"next"}],["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"id","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Lewati navigasi"}],["$","header",null,{"className":"header","children":["$","div",null,{"className":"container nav","children":[["$","$L4",null,{"href":"/","className":"logo","aria-label":"QASTRA beranda","children":[["$","img",null,{"src":"/qastra-release/qastra-icon.svg","alt":"","width":"29","height":"29"}],"QASTRA",["$","span",null,{"className":"tag","children":"STUDIO"}]]}],["$","nav",null,{"aria-label":"Navigasi utama","children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/#workflow","children":"Cara kerja"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","$L4",null,{"href":"/how-to-install/","children":"How to install"}]]}],["$","$L4",null,{"className":"button small","href":"/how-to-install/","children":["Download ",["$","span",null,{"children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"children":["$","div",null,{"className":"container footer","children":[["$","div",null,{"children":[["$","$L4",null,{"href":"/","className":"logo","children":["QASTRA",["$","span",null,{"className":"brand-accent","children":"."}]]}],["$","p",null,{"children":"Test with Clarity. Ship with Confidence."}]]}],["$","div",null,{"children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/how-to-install/","children":"Instalasi"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","a",null,{"href":"https://github.com/Adam-Inzaghi/qastra-release/releases","target":"_blank","rel":"noreferrer","children":"Release notes ↗"}]]}],["$","small",null,{"children":["© ",2026," QASTRA. Built for better testing."]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Object Library · Documentation | QASTRA"}],["$","meta","1",{"name":"description","content":"Objects describe how to find an element on a page (web objects) or how to send a request (API objects). They live in objects/ as JSON and are referenced from sc"}],["$","link","2",{"rel":"icon","href":"/qastra-release/qastra-icon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$8"}},"a":"$@2a","u":"$@2b","b":"xfkwW7odok5ZckRFa4QRq"}
+2e:I[97367,["$2"],"OutletBoundary"]
+12:["$","p",null,{"children":"Building tests"}]
+13:["$","$L4","projects",{"href":"/docs/en/projects/","children":"Projects"}]
+14:["$","$L4","editor",{"href":"/docs/en/editor/","children":"Manual and Script editor"}]
+15:["$","$L4","objects",{"href":"/docs/en/objects/","aria-current":"page","children":"Object Library"}]
+16:["$","$L4","profiles",{"href":"/docs/en/profiles/","children":"Profiles and secrets"}]
+17:["$","$L4","data-files",{"href":"/docs/en/data-files/","children":"Data Files and data binding"}]
+18:["$","$L4","test-groups",{"href":"/docs/en/test-groups/","children":"Test Groups, Collections and Scheduler"}]
+19:["$","$L4","helpers-listeners",{"href":"/docs/en/helpers-listeners/","children":"Keyword Helpers and Test Listeners"}]
+1a:["$","div","Running and results",{"children":[["$","p",null,{"children":"Running and results"}],[["$","$L4","running",{"href":"/docs/en/running/","children":"Running tests"}],["$","$L4","results",{"href":"/docs/en/results/","children":"Results and reports"}]]]}]
+1b:["$","div","API testing",{"children":[["$","p",null,{"children":"API testing"}],[["$","$L4","api-testing",{"href":"/docs/en/api-testing/","children":"API testing"}]]]}]
+1c:["$","div","Integrations and tools",{"children":[["$","p",null,{"children":"Integrations and tools"}],[["$","$L4","integrations",{"href":"/docs/en/integrations/","children":"Integrations"}],["$","$L4","extension",{"href":"/docs/en/extension/","children":"Browser extension"}],["$","$L4","cli",{"href":"/docs/en/cli/","children":"Command line (CLI)"}]]]}]
+1d:["$","div","Reference",{"children":[["$","p",null,{"children":"Reference"}],[["$","$L4","scripting",{"href":"/docs/en/scripting/","children":"Scripting reference"}],["$","$L4","keywords",{"href":"/docs/en/keywords/","children":"Keyword reference"}],["$","$L4","troubleshooting",{"href":"/docs/en/troubleshooting/","children":"Troubleshooting and FAQ"}]]]}]
+2c:T1d33,<p>Objects describe how to find an element on a page (web objects) or how to send a request (API objects). They live in <code>objects/</code> as JSON and are referenced from scripts by id, for example <code>'login/btnSubmit'</code>.</p>
+<h2 id="web-objects-and-locators"><a class="anchor" href="#web-objects-and-locators" aria-hidden="true">#</a>Web objects and locators</h2>
+<p>A web object has one or more locators. At run time they are tried in the order <strong>testid → id → name → class → xpath → label → css → text</strong>, then custom types; the first one that finds the element is used (a visible element is preferred) and the others are fallbacks.</p>
+<p><img src="/qastra-release/docs-img/object-library.jpg" alt="Web object editor" loading="lazy"></p>
+<ul><li><strong>Settings</strong>: object id (folders use <code>/</code>), description, page URL, and <strong>Secret</strong> to mask values typed into this object.</li><li><strong>Selected Locator</strong>: add or remove locators and tick the ones to use. <strong>Highlight</strong> opens Chrome at the object's URL, highlights the element, and reports in the Console how many elements each locator matches (CLI: <code>qastra pick &lt;url&gt; --highlight &lt;object&gt;</code>).</li><li>Manage many items: New file/folder, Refresh, Collapse all; select several with <code>Ctrl</code>/<code>Cmd</code>+click or <code>Shift</code>+click; Delete explains what will be removed before deleting.</li></ul>
+<pre><code>{
+  &quot;description&quot;: &quot;Sign in button&quot;,
+  &quot;pageUrl&quot;: &quot;https://app.example.com/login&quot;,
+  &quot;testid&quot;: &quot;login-submit&quot;,
+  &quot;id&quot;: &quot;btnLogin&quot;,
+  &quot;xpath&quot;: &quot;//button[normalize-space()='Sign in']&quot;,
+  &quot;css&quot;: &quot;form#login button[type=submit]&quot;
+}</code></pre>
+<p>With <code>&quot;strict&quot;: true</code> in <code>qastra.json</code> a locator that matches more than one element is rejected, so tests never click the wrong element. Imported projects use <code>&quot;strict&quot;: false</code> (first match), like their source tool.</p>
+<h2 id="direct-locators-in-scripts"><a class="anchor" href="#direct-locators-in-scripts" aria-hidden="true">#</a>Direct locators in scripts</h2>
+<p>Instead of an object id you can pass a locator directly:</p>
+<div class="table"><table><thead><tr><th>Form</th><th>Example</th></tr></thead><tbody><tr><td><code>css=</code></td><td><code>'css=#username'</code> · <code>'css=button.primary'</code></td></tr><tr><td><code>xpath=</code> or starting with <code>//</code></td><td><code>'//button[text()=&quot;Sign in&quot;]'</code> · <code>'xpath=(//a)[2]'</code></td></tr><tr><td><code>id=</code> · <code>name=</code> · <code>class=</code> · <code>testid=</code></td><td><code>'id=email'</code> · <code>'name=q'</code> · <code>'class=btn primary'</code> · <code>'testid=submit'</code></td></tr><tr><td><code>text=</code> · <code>label=</code></td><td><code>'text=Sign in'</code> (visible text) · <code>'label=Email'</code> (the input of a label)</td></tr></tbody></table></div>
+<h2 id="parameterized-objects"><a class="anchor" href="#parameterized-objects" aria-hidden="true">#</a>Parameterized objects</h2>
+<p>Put <code>${variable}</code> in a locator and fill it from the script with <code>Web.obj</code>:</p>
+<pre><code>{ &quot;xpath&quot;: &quot;//nav//a[normalize-space()='${name}']&quot; }</code></pre>
+<pre><code>Web.click(Web.obj('menu/item', [name: 'Profile']))
+Web.click(Web.obj('menu/item', [name: 'Settings']))</code></pre>
+<p><code>Web.modifyObject('object', property, condition, value)</code> and <code>Web.removeProperty('object', property)</code> build a direct locator from an existing object at run time; see the <a href="/qastra-release/docs/en/keywords/#tabs-frames-screenshots-and-other">keyword reference</a>.</p>
+<h2 id="object-inspector"><a class="anchor" href="#object-inspector" aria-hidden="true">#</a>Object Inspector</h2>
+<p><img src="/qastra-release/docs-img/object-inspector.jpg" alt="Object Inspector" loading="lazy"></p>
+<ol><li>Click <strong>Object Inspector</strong> in the toolbar. The URL is prefilled with the profile's <code>baseUrl</code>. Choose a new session or a QASTRA browser session that is still open.</li><li>Hover over an element (it is highlighted) and click it. The panel shows locators that are unique on that page.</li><li>Enter a name (<code>folder/name</code>; a suggestion is built from the URL and attributes) and press Enter. Inputs with <code>type=password</code> automatically get <code>&quot;secret&quot;: true</code>.</li><li><strong>Pause (use the page)</strong> makes the page usable normally (sign in, navigate); <strong>Resume picking</strong> continues. <strong>Done</strong> or closing the browser ends the session.</li></ol>
+<p>Existing names are never overwritten. Candidates that match more than one element are dropped; if nothing is unique, pick the parent element.</p>
+<p>CLI: <code>qastra pick &lt;url&gt; [--project &lt;dir&gt;]</code>.</p>
+<h2 id="object-record"><a class="anchor" href="#object-record" aria-hidden="true">#</a>Object Record</h2>
+<p>Click <strong>Object Record</strong>, enter a URL and a test case name, and use the page normally. Clicks, typing, dropdown choices, Enter, scrolling, drag and drop, file upload, maximize/resize, reload and back are recorded as <code>Web.*</code> steps together with new objects. Click <strong>Done</strong> to save.</p>
+<p>Password fields are not recorded (the step uses <code>Env.get('password')</code>); elements without a unique locator are written as comments for you to complete.</p>
+<p>CLI: <code>qastra record &lt;url&gt; [--name TC_x]</code>.</p>
+<h2 id="magic-object-library-and-ai-settings"><a class="anchor" href="#magic-object-library-and-ai-settings" aria-hidden="true">#</a>Magic Object Library and AI Settings</h2>
+<p>Click ✦ at the right of the tab bar. Paste the page source (<code>Ctrl+U</code> in the browser) or an element's outerHTML, choose <strong>Local parser</strong> (offline) or <strong>AI</strong>, then <strong>Generate</strong>. Check names and locators, choose a target folder (<strong>Choose folder…</strong> or click a folder in the Object Library), then <strong>Save to Object Library</strong>. Existing objects are skipped unless <strong>Overwrite objects that already exist</strong> is ticked.</p>
+<p><img src="/qastra-release/docs-img/magic-object-library.jpg" alt="Magic Object Library with the local parser" loading="lazy"></p>
+<p><strong>AI Settings</strong> (a tab in the same panel) stores the Base URL of an OpenAI-compatible chat completions endpoint (a public provider or a local LLM), an API key and a model, with <strong>Fetch Models</strong> and <strong>Test connection</strong>. Settings are stored in the app data (<code>ai.json</code>), not in the project, and the API key is never sent back to the page after saving. The HTML you paste is sent to that endpoint only when the AI mode is selected; always review AI output before using it.</p>
+<h2 id="api-objects"><a class="anchor" href="#api-objects" aria-hidden="true">#</a>API objects</h2>
+<p>API objects (Web Service Requests) store a REST or SOAP request: method, URL, variables with defaults, headers and body. They are described in detail in <a href="/qastra-release/docs/en/api-testing/">API testing</a>.</p>
+<p><img src="/qastra-release/docs-img/object-api.jpg" alt="API object editor" loading="lazy"></p>1e:["$","div",null,{"className":"docs-main","children":[["$","article",null,{"className":"docs-content","children":[["$","p",null,{"className":"docs-crumb","children":"Building tests"}],["$","h1",null,{"children":"Object Library"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]]}],"$L2d"]}]
+1f:["$","aside",null,{"className":"docs-toc","children":[["$","p",null,{"children":"On this page"}],[["$","a","web-objects-and-locators",{"href":"#web-objects-and-locators","children":"Web objects and locators"}],["$","a","direct-locators-in-scripts",{"href":"#direct-locators-in-scripts","children":"Direct locators in scripts"}],["$","a","parameterized-objects",{"href":"#parameterized-objects","children":"Parameterized objects"}],["$","a","object-inspector",{"href":"#object-inspector","children":"Object Inspector"}],["$","a","object-record",{"href":"#object-record","children":"Object Record"}],["$","a","magic-object-library-and-ai-settings",{"href":"#magic-object-library-and-ai-settings","children":"Magic Object Library and AI Settings"}],["$","a","api-objects",{"href":"#api-objects","children":"API objects"}]]]}]
+20:["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/341b1kjo5od6-.js","async":true}]
+21:["$","$L2e",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+8:300
+2d:["$","div",null,{"className":"docs-pager","children":[["$","$L4",null,{"href":"/docs/en/editor/","children":[["$","small",null,{"children":["← ","Previous"]}],"Manual and Script editor"]}],["$","$L4",null,{"href":"/docs/en/profiles/","className":"next","children":[["$","small",null,{"children":["Next"," →"]}],"Profiles and secrets"]}]]}]
+2f:null
+2b:true
+8:C
+2a:0
+f:"$undefined"
+c:"$undefined"
+a:"$undefined"
+7:"$undefined"
+29:"$undefined"
+22:"$undefined"

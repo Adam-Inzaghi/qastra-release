@@ -1,0 +1,8 @@
+:HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
+:HL["/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","style"]
+:HL["/qastra-release/qastra-icon.svg","image"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"objects","s":["search.json"]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196704,"c":"$Q3"}]]
+1:[["children",{"s":"docs","h":131168,"c":"$Q2"}]]
+0:{"b":"xfkwW7odok5ZckRFa4QRq","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:"/qastra-release/_next/static/chunks/08mika-44sn50.js"
+3:"/qastra-release/_next/static/chunks/341b1kjo5od6-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+11:I[68545,["$2","$3"],"default"]
+23:"ViewportBoundary"
+24:I[97367,["$2"],"$23"]
+25:"MetadataBoundary"
+26:I[97367,["$2"],"$25"]
+27:"$Sreact.suspense"
+28:I[27201,["$2"],"IconMark"]
+:HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
+:HL["/qastra-release/qastra-icon.svg","image"]
+:HL["/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","style"]
+8:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"docs","lang":"id","children":[["$","div",null,{"className":"docs-top","children":["$","div",null,{"className":"container docs-topbar","children":[["$","$L4",null,{"href":"/docs/id/","className":"docs-brand","children":"Dokumentasi"}],["$","$L11",null,{"lang":"id","placeholder":"Cari di dokumentasi…","noResults":"Tidak ada hasil untuk"}],["$","$L4",null,{"className":"docs-lang","href":"/docs/en/objects/","hrefLang":"en","children":"English"}]]}]}],["$","div",null,{"className":"container docs-grid","children":[["$","nav",null,{"className":"docs-nav","aria-label":"Dokumentasi","children":[["$","div","Getting started",{"children":[["$","p",null,{"children":"Memulai"}],[["$","$L4","introduction",{"href":"/docs/id/introduction/","children":"Pengenalan"}],["$","$L4","installation",{"href":"/docs/id/installation/","children":"Instalasi"}],["$","$L4","quick-start",{"href":"/docs/id/quick-start/","children":"Mulai cepat"}]]]}],["$","div","Building tests",{"children":["$L12",["$L13","$L14","$L15","$L16","$L17","$L18","$L19"]]}],"$L1a","$L1b","$L1c","$L1d"]}],"$L1e","$L1f"]}]]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"objects","s":["search.json"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$d","s":"$8"},"c":"$Q10"}]]
+b:[["children",{"s":{"n":"lang","t":"d","k":"id","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","precedence":"next"}]],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":null,"s":"$8"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","precedence":"next"}],["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"id","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Lewati navigasi"}],["$","header",null,{"className":"header","children":["$","div",null,{"className":"container nav","children":[["$","$L4",null,{"href":"/","className":"logo","aria-label":"QASTRA beranda","children":[["$","img",null,{"src":"/qastra-release/qastra-icon.svg","alt":"","width":"29","height":"29"}],"QASTRA",["$","span",null,{"className":"tag","children":"STUDIO"}]]}],["$","nav",null,{"aria-label":"Navigasi utama","children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/#workflow","children":"Cara kerja"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","$L4",null,{"href":"/how-to-install/","children":"How to install"}]]}],["$","$L4",null,{"className":"button small","href":"/how-to-install/","children":["Download ",["$","span",null,{"children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"children":["$","div",null,{"className":"container footer","children":[["$","div",null,{"children":[["$","$L4",null,{"href":"/","className":"logo","children":["QASTRA",["$","span",null,{"className":"brand-accent","children":"."}]]}],["$","p",null,{"children":"Test with Clarity. Ship with Confidence."}]]}],["$","div",null,{"children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/how-to-install/","children":"Instalasi"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","a",null,{"href":"https://github.com/Adam-Inzaghi/qastra-release/releases","target":"_blank","rel":"noreferrer","children":"Release notes ↗"}]]}],["$","small",null,{"children":["© ",2026," QASTRA. Built for better testing."]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Object Library · Dokumentasi | QASTRA"}],["$","meta","1",{"name":"description","content":"Object menjelaskan cara menemukan elemen di halaman (object web) atau cara mengirim request (object API). Object disimpan di objects/ sebagai JSON dan dirujuk d"}],["$","link","2",{"rel":"icon","href":"/qastra-release/qastra-icon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$8"}},"a":"$@2a","u":"$@2b","b":"xfkwW7odok5ZckRFa4QRq"}
+2e:I[97367,["$2"],"OutletBoundary"]
+12:["$","p",null,{"children":"Menyusun test"}]
+13:["$","$L4","projects",{"href":"/docs/id/projects/","children":"Project"}]
+14:["$","$L4","editor",{"href":"/docs/id/editor/","children":"Editor Manual dan Script"}]
+15:["$","$L4","objects",{"href":"/docs/id/objects/","aria-current":"page","children":"Object Library"}]
+16:["$","$L4","profiles",{"href":"/docs/id/profiles/","children":"Profile dan secret"}]
+17:["$","$L4","data-files",{"href":"/docs/id/data-files/","children":"Data Files dan data binding"}]
+18:["$","$L4","test-groups",{"href":"/docs/id/test-groups/","children":"Test Group, Collection, dan Scheduler"}]
+19:["$","$L4","helpers-listeners",{"href":"/docs/id/helpers-listeners/","children":"Keyword Helper dan Test Listener"}]
+1a:["$","div","Running and results",{"children":[["$","p",null,{"children":"Menjalankan dan hasil"}],[["$","$L4","running",{"href":"/docs/id/running/","children":"Menjalankan test"}],["$","$L4","results",{"href":"/docs/id/results/","children":"Hasil dan report"}]]]}]
+1b:["$","div","API testing",{"children":[["$","p",null,{"children":"Testing API"}],[["$","$L4","api-testing",{"href":"/docs/id/api-testing/","children":"Testing API"}]]]}]
+1c:["$","div","Integrations and tools",{"children":[["$","p",null,{"children":"Integrasi dan alat"}],[["$","$L4","integrations",{"href":"/docs/id/integrations/","children":"Integrasi"}],["$","$L4","extension",{"href":"/docs/id/extension/","children":"Extension browser"}],["$","$L4","cli",{"href":"/docs/id/cli/","children":"Command line (CLI)"}]]]}]
+1d:["$","div","Reference",{"children":[["$","p",null,{"children":"Referensi"}],[["$","$L4","scripting",{"href":"/docs/id/scripting/","children":"Referensi scripting"}],["$","$L4","keywords",{"href":"/docs/id/keywords/","children":"Referensi keyword"}],["$","$L4","troubleshooting",{"href":"/docs/id/troubleshooting/","children":"Pemecahan masalah dan FAQ"}]]]}]
+2c:T1ce7,<p>Object menjelaskan cara menemukan elemen di halaman (object web) atau cara mengirim request (object API). Object disimpan di <code>objects/</code> sebagai JSON dan dirujuk dari script lewat id, misalnya <code>'login/btnSubmit'</code>.</p>
+<h2 id="object-web-dan-locator"><a class="anchor" href="#object-web-dan-locator" aria-hidden="true">#</a>Object web dan locator</h2>
+<p>Object web punya satu atau beberapa locator. Saat run, locator dicoba dengan urutan <strong>testid → id → name → class → xpath → label → css → text</strong>, lalu tipe custom; locator pertama yang menemukan elemen dipakai (elemen yang terlihat diutamakan), sisanya cadangan.</p>
+<p><img src="/qastra-release/docs-img/object-library.jpg" alt="Editor object web" loading="lazy"></p>
+<ul><li><strong>Settings</strong>: id object (folder memakai <code>/</code>), deskripsi, URL halaman, dan <strong>Secret</strong> untuk menyamarkan nilai yang diketik ke object ini.</li><li><strong>Selected Locator</strong>: tambah atau hapus locator dan centang yang dipakai. <strong>Sorot</strong> membuka Chrome di URL object, menyorot elemennya, dan melaporkan di Console berapa elemen yang cocok untuk setiap locator (CLI: <code>qastra pick &lt;url&gt; --highlight &lt;object&gt;</code>).</li><li>Mengelola banyak item: file/folder baru, Muat Ulang, Collapse; pilih beberapa dengan <code>Ctrl</code>/<code>Cmd</code>+klik atau <code>Shift</code>+klik; Hapus menjelaskan apa yang akan terhapus sebelum menghapus.</li></ul>
+<pre><code>{
+  &quot;description&quot;: &quot;Tombol masuk&quot;,
+  &quot;pageUrl&quot;: &quot;https://app.example.com/login&quot;,
+  &quot;testid&quot;: &quot;login-submit&quot;,
+  &quot;id&quot;: &quot;btnLogin&quot;,
+  &quot;xpath&quot;: &quot;//button[normalize-space()='Masuk']&quot;,
+  &quot;css&quot;: &quot;form#login button[type=submit]&quot;
+}</code></pre>
+<p>Dengan <code>&quot;strict&quot;: true</code> di <code>qastra.json</code>, locator yang cocok dengan lebih dari satu elemen ditolak, jadi test tidak pernah mengklik elemen yang salah. Project hasil impor memakai <code>&quot;strict&quot;: false</code> (elemen pertama), seperti tool asalnya.</p>
+<h2 id="locator-langsung-di-script"><a class="anchor" href="#locator-langsung-di-script" aria-hidden="true">#</a>Locator langsung di script</h2>
+<p>Selain id object, locator bisa ditulis langsung:</p>
+<div class="table"><table><thead><tr><th>Bentuk</th><th>Contoh</th></tr></thead><tbody><tr><td><code>css=</code></td><td><code>'css=#username'</code> · <code>'css=button.primary'</code></td></tr><tr><td><code>xpath=</code> atau diawali <code>//</code></td><td><code>'//button[text()=&quot;Masuk&quot;]'</code> · <code>'xpath=(//a)[2]'</code></td></tr><tr><td><code>id=</code> · <code>name=</code> · <code>class=</code> · <code>testid=</code></td><td><code>'id=email'</code> · <code>'name=q'</code> · <code>'class=btn primary'</code> · <code>'testid=submit'</code></td></tr><tr><td><code>text=</code> · <code>label=</code></td><td><code>'text=Masuk'</code> (teks yang terlihat) · <code>'label=Email'</code> (input milik label)</td></tr></tbody></table></div>
+<h2 id="object-berparameter"><a class="anchor" href="#object-berparameter" aria-hidden="true">#</a>Object berparameter</h2>
+<p>Tulis <code>${variabel}</code> di locator dan isi dari script dengan <code>Web.obj</code>:</p>
+<pre><code>{ &quot;xpath&quot;: &quot;//nav//a[normalize-space()='${name}']&quot; }</code></pre>
+<pre><code>Web.click(Web.obj('menu/item', [name: 'Profil']))
+Web.click(Web.obj('menu/item', [name: 'Pengaturan']))</code></pre>
+<p><code>Web.modifyObject('object', properti, kondisi, nilai)</code> dan <code>Web.removeProperty('object', properti)</code> membuat locator langsung dari object yang ada saat run; lihat <a href="/qastra-release/docs/id/keywords/#tab-frame-screenshot-dan-lainnya">referensi keyword</a>.</p>
+<h2 id="object-inspector"><a class="anchor" href="#object-inspector" aria-hidden="true">#</a>Object Inspector</h2>
+<p><img src="/qastra-release/docs-img/object-inspector.jpg" alt="Object Inspector" loading="lazy"></p>
+<ol><li>Klik <strong>Object Inspector</strong> di toolbar. URL sudah terisi <code>baseUrl</code> profile. Pilih sesi baru atau sesi browser QASTRA yang masih terbuka.</li><li>Arahkan kursor ke elemen (elemen disorot) lalu klik. Panel menampilkan locator yang unik di halaman itu.</li><li>Isi nama (<code>folder/nama</code>; saran dibuat dari URL dan atribut) lalu tekan Enter. Input dengan <code>type=password</code> otomatis mendapat <code>&quot;secret&quot;: true</code>.</li><li><strong>Jeda (pakai halaman)</strong> membuat halaman bisa dipakai biasa (login, berpindah halaman); <strong>Lanjut pilih</strong> meneruskan. <strong>Selesai</strong> atau menutup browser mengakhiri sesi.</li></ol>
+<p>Nama yang sudah ada tidak pernah ditimpa. Kandidat yang cocok dengan lebih dari satu elemen dibuang; bila tidak ada yang unik, pilih elemen induknya.</p>
+<p>CLI: <code>qastra pick &lt;url&gt; [--project &lt;dir&gt;]</code>.</p>
+<h2 id="object-record"><a class="anchor" href="#object-record" aria-hidden="true">#</a>Object Record</h2>
+<p>Klik <strong>Object Record</strong>, isi URL dan nama test case, lalu pakai halaman seperti biasa. Klik, ketikan, pilihan dropdown, Enter, scroll, drag and drop, unggah file, maximize/resize, reload, dan back direkam sebagai langkah <code>Web.*</code> beserta object baru. Klik <strong>Selesai</strong> untuk menyimpan.</p>
+<p>Field password tidak direkam (langkahnya memakai <code>Env.get('password')</code>); elemen tanpa locator unik ditulis sebagai komentar untuk Anda lengkapi.</p>
+<p>CLI: <code>qastra record &lt;url&gt; [--name TC_x]</code>.</p>
+<h2 id="magic-object-library-dan-ai-settings"><a class="anchor" href="#magic-object-library-dan-ai-settings" aria-hidden="true">#</a>Magic Object Library dan AI Settings</h2>
+<p>Klik ✦ di kanan bar tab. Tempel source halaman (<code>Ctrl+U</code> di browser) atau outerHTML sebuah elemen, pilih <strong>parser lokal</strong> (offline) atau <strong>AI</strong>, lalu <strong>Buat</strong>. Periksa nama dan locator, pilih folder tujuan (<strong>Pilih folder…</strong> atau klik folder di Object Library), lalu <strong>Simpan ke Object Library</strong>. Object yang sudah ada dilewati kecuali <strong>Timpa object yang sudah ada</strong> dicentang.</p>
+<p><img src="/qastra-release/docs-img/magic-object-library.jpg" alt="Magic Object Library dengan parser lokal" loading="lazy"></p>
+<p><strong>AI Settings</strong> (tab di panel yang sama) menyimpan Base URL endpoint chat completions yang kompatibel OpenAI (provider publik atau LLM lokal), API key, dan model, dengan <strong>Ambil Daftar Model</strong> dan <strong>Tes koneksi</strong>. Setting disimpan di data aplikasi (<code>ai.json</code>), bukan di project, dan API key tidak pernah dikirim balik ke halaman setelah disimpan. HTML yang Anda tempel hanya dikirim ke endpoint itu bila mode AI dipilih; selalu periksa hasil AI sebelum dipakai.</p>
+<h2 id="object-api"><a class="anchor" href="#object-api" aria-hidden="true">#</a>Object API</h2>
+<p>Object API (Web Service Request) menyimpan request REST atau SOAP: method, URL, variabel beserta default, header, dan body. Penjelasan lengkap ada di <a href="/qastra-release/docs/id/api-testing/">Testing API</a>.</p>
+<p><img src="/qastra-release/docs-img/object-api.jpg" alt="Editor object API" loading="lazy"></p>1e:["$","div",null,{"className":"docs-main","children":[["$","article",null,{"className":"docs-content","children":[["$","p",null,{"className":"docs-crumb","children":"Menyusun test"}],["$","h1",null,{"children":"Object Library"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]]}],"$L2d"]}]
+1f:["$","aside",null,{"className":"docs-toc","children":[["$","p",null,{"children":"Di halaman ini"}],[["$","a","object-web-dan-locator",{"href":"#object-web-dan-locator","children":"Object web dan locator"}],["$","a","locator-langsung-di-script",{"href":"#locator-langsung-di-script","children":"Locator langsung di script"}],["$","a","object-berparameter",{"href":"#object-berparameter","children":"Object berparameter"}],["$","a","object-inspector",{"href":"#object-inspector","children":"Object Inspector"}],["$","a","object-record",{"href":"#object-record","children":"Object Record"}],["$","a","magic-object-library-dan-ai-settings",{"href":"#magic-object-library-dan-ai-settings","children":"Magic Object Library dan AI Settings"}],["$","a","object-api",{"href":"#object-api","children":"Object API"}]]]}]
+20:["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/341b1kjo5od6-.js","async":true}]
+21:["$","$L2e",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+8:300
+2d:["$","div",null,{"className":"docs-pager","children":[["$","$L4",null,{"href":"/docs/id/editor/","children":[["$","small",null,{"children":["← ","Sebelumnya"]}],"Editor Manual dan Script"]}],["$","$L4",null,{"href":"/docs/id/profiles/","className":"next","children":[["$","small",null,{"children":["Berikutnya"," →"]}],"Profile dan secret"]}]]}]
+2f:null
+2b:true
+8:C
+2a:0
+f:"$undefined"
+c:"$undefined"
+a:"$undefined"
+7:"$undefined"
+29:"$undefined"
+22:"$undefined"

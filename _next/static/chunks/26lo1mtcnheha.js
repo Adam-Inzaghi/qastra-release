@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,35403,t=>{"use strict";t.i(47167);var e=t.i(71645);t.s(["default",0,function(){return(0,e.useEffect)(()=>{let t="en";try{"id"===localStorage.getItem("qastra-docs-lang")&&(t="id")}catch{}location.replace(`/qastra-release/docs/${t}/`)},[]),null}])}]);

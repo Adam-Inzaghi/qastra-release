@@ -1,0 +1,104 @@
+1:"$Sreact.fragment"
+2:"/qastra-release/_next/static/chunks/08mika-44sn50.js"
+3:"/qastra-release/_next/static/chunks/341b1kjo5od6-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+11:I[68545,["$2","$3"],"default"]
+23:"ViewportBoundary"
+24:I[97367,["$2"],"$23"]
+25:"MetadataBoundary"
+26:I[97367,["$2"],"$25"]
+27:"$Sreact.suspense"
+28:I[27201,["$2"],"IconMark"]
+:HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
+:HL["/qastra-release/qastra-icon.svg","image"]
+:HL["/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","style"]
+8:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"docs","lang":"en","children":[["$","div",null,{"className":"docs-top","children":["$","div",null,{"className":"container docs-topbar","children":[["$","$L4",null,{"href":"/docs/en/","className":"docs-brand","children":"Documentation"}],["$","$L11",null,{"lang":"en","placeholder":"Search the docs…","noResults":"No results for"}],["$","$L4",null,{"className":"docs-lang","href":"/docs/id/projects/","hrefLang":"id","children":"Bahasa Indonesia"}]]}]}],["$","div",null,{"className":"container docs-grid","children":[["$","nav",null,{"className":"docs-nav","aria-label":"Documentation","children":[["$","div","Getting started",{"children":[["$","p",null,{"children":"Getting started"}],[["$","$L4","introduction",{"href":"/docs/en/introduction/","children":"Introduction"}],["$","$L4","installation",{"href":"/docs/en/installation/","children":"Installation"}],["$","$L4","quick-start",{"href":"/docs/en/quick-start/","children":"Quick start"}]]]}],["$","div","Building tests",{"children":["$L12",["$L13","$L14","$L15","$L16","$L17","$L18","$L19"]]}],"$L1a","$L1b","$L1c","$L1d"]}],"$L1e","$L1f"]}]]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"projects","s":["search.json"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$d","s":"$8"},"c":"$Q10"}]]
+b:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","precedence":"next"}]],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":null,"s":"$8"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","precedence":"next"}],["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"id","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Lewati navigasi"}],["$","header",null,{"className":"header","children":["$","div",null,{"className":"container nav","children":[["$","$L4",null,{"href":"/","className":"logo","aria-label":"QASTRA beranda","children":[["$","img",null,{"src":"/qastra-release/qastra-icon.svg","alt":"","width":"29","height":"29"}],"QASTRA",["$","span",null,{"className":"tag","children":"STUDIO"}]]}],["$","nav",null,{"aria-label":"Navigasi utama","children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/#workflow","children":"Cara kerja"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","$L4",null,{"href":"/how-to-install/","children":"How to install"}]]}],["$","$L4",null,{"className":"button small","href":"/how-to-install/","children":["Download ",["$","span",null,{"children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"children":["$","div",null,{"className":"container footer","children":[["$","div",null,{"children":[["$","$L4",null,{"href":"/","className":"logo","children":["QASTRA",["$","span",null,{"className":"brand-accent","children":"."}]]}],["$","p",null,{"children":"Test with Clarity. Ship with Confidence."}]]}],["$","div",null,{"children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/how-to-install/","children":"Instalasi"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","a",null,{"href":"https://github.com/Adam-Inzaghi/qastra-release/releases","target":"_blank","rel":"noreferrer","children":"Release notes ↗"}]]}],["$","small",null,{"children":["© ",2026," QASTRA. Built for better testing."]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Projects · Documentation | QASTRA"}],["$","meta","1",{"name":"description","content":"A QASTRA project is a plain folder of text files (JSON and Groovy), so it is easy to keep in Git. This page covers the folder layout, the qastra.json settings, "}],["$","link","2",{"rel":"icon","href":"/qastra-release/qastra-icon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$8"}},"a":"$@2a","u":"$@2b","b":"xfkwW7odok5ZckRFa4QRq"}
+2e:I[97367,["$2"],"OutletBoundary"]
+12:["$","p",null,{"children":"Building tests"}]
+13:["$","$L4","projects",{"href":"/docs/en/projects/","aria-current":"page","children":"Projects"}]
+14:["$","$L4","editor",{"href":"/docs/en/editor/","children":"Manual and Script editor"}]
+15:["$","$L4","objects",{"href":"/docs/en/objects/","children":"Object Library"}]
+16:["$","$L4","profiles",{"href":"/docs/en/profiles/","children":"Profiles and secrets"}]
+17:["$","$L4","data-files",{"href":"/docs/en/data-files/","children":"Data Files and data binding"}]
+18:["$","$L4","test-groups",{"href":"/docs/en/test-groups/","children":"Test Groups, Collections and Scheduler"}]
+19:["$","$L4","helpers-listeners",{"href":"/docs/en/helpers-listeners/","children":"Keyword Helpers and Test Listeners"}]
+1a:["$","div","Running and results",{"children":[["$","p",null,{"children":"Running and results"}],[["$","$L4","running",{"href":"/docs/en/running/","children":"Running tests"}],["$","$L4","results",{"href":"/docs/en/results/","children":"Results and reports"}]]]}]
+1b:["$","div","API testing",{"children":[["$","p",null,{"children":"API testing"}],[["$","$L4","api-testing",{"href":"/docs/en/api-testing/","children":"API testing"}]]]}]
+1c:["$","div","Integrations and tools",{"children":[["$","p",null,{"children":"Integrations and tools"}],[["$","$L4","integrations",{"href":"/docs/en/integrations/","children":"Integrations"}],["$","$L4","extension",{"href":"/docs/en/extension/","children":"Browser extension"}],["$","$L4","cli",{"href":"/docs/en/cli/","children":"Command line (CLI)"}]]]}]
+1d:["$","div","Reference",{"children":[["$","p",null,{"children":"Reference"}],[["$","$L4","scripting",{"href":"/docs/en/scripting/","children":"Scripting reference"}],["$","$L4","keywords",{"href":"/docs/en/keywords/","children":"Keyword reference"}],["$","$L4","troubleshooting",{"href":"/docs/en/troubleshooting/","children":"Troubleshooting and FAQ"}]]]}]
+2c:T274e,<p>A QASTRA project is a plain folder of text files (JSON and Groovy), so it is easy to keep in Git. This page covers the folder layout, the <code>qastra.json</code> settings, and how to create, open, import and export projects.</p>
+<h2 id="project-structure"><a class="anchor" href="#project-structure" aria-hidden="true">#</a>Project structure</h2>
+<pre><code>project/
+├── qastra.json      run settings and editor mode
+├── profiles/        per-environment variables; *.local.json = personal overrides (do not commit)
+├── objects/         web locators or API requests (JSON)
+├── tests/           test cases (Groovy)
+├── suites/          Test Groups (JSON)
+├── collections/     Test Group Collections (JSON)
+├── keywords/        Keyword Helpers (Groovy)
+├── listeners/       Test Listeners (Groovy)
+├── data/            data files: JSON descriptors, CSV, TSV, XLSX
+├── imports.groovy   Global Imports
+└── reports/         run results (ignored by Git)</code></pre>
+<p>When a project is created or opened, the standard folders are created automatically; empty folders get a <code>.gitkeep</code>, and a <code>.gitignore</code> containing <code>reports/</code> is added if missing. Object and test paths in scripts are relative to the project. Renaming in Studio updates literal ids in scripts and Test Groups, but names built at runtime (for example <code>'login/' + name</code>) cannot be updated.</p>
+<h2 id="qastra-json"><a class="anchor" href="#qastra-json" aria-hidden="true">#</a>qastra.json</h2>
+<div class="table"><table><thead><tr><th>Field</th><th>Meaning</th><th>Default</th></tr></thead><tbody><tr><td><code>browser</code>, <code>headless</code></td><td>Default browser and windowless mode.</td><td><code>chrome</code>, <code>false</code></td></tr><tr><td><code>timeout</code></td><td>Element wait limit in seconds (auto-wait, <code>verify*</code>, <code>wait*</code>).</td><td><code>10</code></td></tr><tr><td><code>pageTimeout</code></td><td>Page load and API request limit in seconds.</td><td><code>30</code></td></tr><tr><td><code>strict</code></td><td><code>true</code>: a locator must match exactly one element. Imported projects use <code>false</code> (first element).</td><td><code>true</code></td></tr><tr><td><code>slowMo</code></td><td>Pause before every action (ms), for demos.</td><td><code>0</code></td></tr><tr><td><code>screenshotOnFailure</code>, <code>screenshotEveryStep</code></td><td>Screenshot on failure / after every step that changes the screen.</td><td><code>true</code>, <code>false</code></td></tr><tr><td><code>viewport</code>, <code>userAgent</code></td><td>Viewport size (for example <code>&quot;390x844&quot;</code>) and user agent (<code>android</code>, <code>iphone</code>, <code>ipad</code>, or a full string).</td><td>window size</td></tr><tr><td><code>parallel</code></td><td>Number of test cases that run at the same time (1–16).</td><td><code>1</code></td></tr><tr><td><code>profile</code></td><td>Default profile.</td><td><code>default</code></td></tr><tr><td><code>compat</code></td><td>Editor mode: <code>&quot;native&quot;</code> (new projects) or <code>&quot;import&quot;</code> (imported projects).</td><td>not set</td></tr></tbody></table></div>
+<p>Example:</p>
+<pre><code>{
+  &quot;browser&quot;: &quot;chrome&quot;,
+  &quot;headless&quot;: false,
+  &quot;timeout&quot;: 10,
+  &quot;pageTimeout&quot;: 60,
+  &quot;strict&quot;: true,
+  &quot;screenshotOnFailure&quot;: true,
+  &quot;profile&quot;: &quot;default&quot;
+}</code></pre>
+<p>You can edit <code>timeout</code>, <code>pageTimeout</code> and the editor mode from <strong>Project → Settings…</strong> without opening the file. See <a href="/qastra-release/docs/en/running/#project-settings-and-timeouts">Project Settings and timeouts</a>.</p>
+<p><strong>Editor mode</strong> (<code>compat</code>) only changes autocomplete. <code>native</code> does not suggest import-style helpers (<code>KeywordUtil</code>, <code>RunConfiguration</code>, <code>Response</code> getters); <code>import</code> suggests them too. Scripts that use those helpers run in both modes. Older projects without the field keep suggesting everything.</p>
+<h2 id="new-open-and-close"><a class="anchor" href="#new-open-and-close" aria-hidden="true">#</a>New, open and close</h2>
+<ul><li><strong>File → New Project…</strong>: enter a name, Base URL and location (<strong>Browse…</strong> to pick a folder). Projects outside the default workspace are remembered, so they keep appearing in Open Project.</li><li><strong>File → Open Project…</strong> lists the last 7 projects (✕ only removes an entry from the list; files stay on disk) and <strong>Browse…</strong> for any folder that contains <code>qastra.json</code>. A folder without one is turned into a QASTRA project (existing files are not overwritten).</li><li><strong>File → Close Project</strong> closes the active project.</li></ul>
+<h2 id="import-script"><a class="anchor" href="#import-script" aria-hidden="true">#</a>Import Script</h2>
+<p><strong>File → Import Script…</strong>. Choose the source: a Groovy test project (<code>Scripts</code> / <code>Object Repository</code>) to convert, or a QASTRA project to copy. Pick the source folder and a target project name, or tick merge into an existing project (files with the same name are replaced). The source folder is never changed.</p>
+<p><img src="/qastra-release/docs-img/import.jpg" alt="Import Script dialog" loading="lazy"></p>
+<p>Converted: test cases, custom keywords (become Keyword Helpers), test listeners (become QASTRA hooks), test suites and data binding (become Test Groups), test suite collections, web and REST/SOAP objects, profiles, data files, and import lines collected into <code>imports.groovy</code>. Details are in the Console and in <code>import-report.html</code>: unsupported keywords and syntax, CustomKeywords, data files, missing references and API object notes. Imported projects get <code>&quot;compat&quot;: &quot;import&quot;</code> and <code>&quot;strict&quot;: false</code>.</p>
+<div class="table"><table><thead><tr><th>Source</th><th>Becomes in QASTRA</th></tr></thead><tbody><tr><td><code>WebUI.*</code></td><td><code>Web.*</code> (argument order is swapped where it differs)</td></tr><tr><td><code>WS.*</code></td><td><code>Api.*</code>; <code>WS.verifyMatch/Equal/…</code> become <code>Check.*</code></td></tr><tr><td><code>verifyMatch</code>, <code>verifyEqual</code>, <code>verifyGreaterThan</code>, …</td><td><code>Check.match</code>, <code>Check.equal</code>, <code>Check.greater</code>, …</td></tr><tr><td><code>findTestObject('Object Repository/a/b')</code> · <code>GlobalVariable.x</code> · <code>FailureHandling.*</code></td><td><code>'a/b'</code> · <code>Env.x</code> · <code>Fail.*</code></td></tr></tbody></table></div>
+<p>Not converted (listed in the report): native mobile/desktop keywords, direct Selenium calls, image-based automation, encrypted values (replace with secret profile values), guessed SOAPAction, request verification scripts.</p>
+<div class="note"><p>Recommended migration: import into a separate folder with a short path (Windows limits paths to 260 characters) → read <code>import-report.html</code> → run <code>qastra check</code> → fix → run against an environment you are allowed to test → compare with your baseline. A successful parse does not prove equal results.</p></div>
+<h2 id="export-project"><a class="anchor" href="#export-project" aria-hidden="true">#</a>Export Project</h2>
+<p><strong>File → Export Project…</strong> writes a copy of the project as a Groovy test project (<code>Scripts/</code>, <code>Object Repository/</code>, <code>Test Cases/</code>, <code>Test Suites/</code>, <code>Profiles/</code>, <code>Keywords/</code>, <code>Test Listeners/</code>, <code>Data Files/</code>, a <code>.prj</code> file). The target folder must be empty or a previous export. The QASTRA project is not changed.</p>
+<ul><li>QASTRA keywords are mapped to their equivalents; object arguments become <code>findTestObject(...)</code>; required timeouts are filled from <code>timeout</code>/<code>pageTimeout</code>.</li><li>Direct locators in scripts become new objects under <code>Object Repository/Exported Locators/</code>.</li><li>Keywords without a one-line equivalent run through <code>Keywords/qastra/Compat.groovy</code>, which is written too.</li><li><code>*.local.json</code> profiles are not exported. Secret values are written as plain text, so treat the export folder as sensitive.</li></ul>
+<p>CLI: <code>qastra import &lt;source&gt; &lt;folder&gt;</code> and <code>qastra export &lt;project&gt; &lt;folder&gt; [--format groovy]</code>.</p>
+<h2 id="global-imports"><a class="anchor" href="#global-imports" aria-hidden="true">#</a>Global Imports</h2>
+<p><strong>Project → Global Imports…</strong> opens <code>imports.groovy</code>: the QASTRA packages and common classes available in every script without writing an import. Removing a line does not disable the class. Wrong lines are marked at their line number (red = error, amber = check) and explained under the editor: format, unknown package, misspelled class name (with a suggestion), duplicate import or conflicting alias.</p>
+<pre><code>import qastra.web.Web
+import qastra.api.Api
+import qastra.check.Check
+import qastra.core.Env
+import groovy.json.JsonOutput
+import org.apache.commons.lang3.StringUtils</code></pre>
+<h2 id="project-view-and-git"><a class="anchor" href="#project-view-and-git" aria-hidden="true">#</a>Project View and Git</h2>
+<ul><li><strong>Project View</strong> shows every file in the project; files without a dedicated editor open read-only.</li><li><strong>Git</strong> shows the branch and changes of the project folder. Click a file to see its diff; <strong>Commit</strong> (files in the project folder only), <strong>Pull</strong> (fast-forward only) and <strong>Push</strong>. Output appears in the Console. The repository must already be configured on your computer.</li></ul>1e:["$","div",null,{"className":"docs-main","children":[["$","article",null,{"className":"docs-content","children":[["$","p",null,{"className":"docs-crumb","children":"Building tests"}],["$","h1",null,{"children":"Projects"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$2c"}}]]}],"$L2d"]}]
+1f:["$","aside",null,{"className":"docs-toc","children":[["$","p",null,{"children":"On this page"}],[["$","a","project-structure",{"href":"#project-structure","children":"Project structure"}],["$","a","qastra-json",{"href":"#qastra-json","children":"qastra.json"}],["$","a","new-open-and-close",{"href":"#new-open-and-close","children":"New, open and close"}],["$","a","import-script",{"href":"#import-script","children":"Import Script"}],["$","a","export-project",{"href":"#export-project","children":"Export Project"}],["$","a","global-imports",{"href":"#global-imports","children":"Global Imports"}],["$","a","project-view-and-git",{"href":"#project-view-and-git","children":"Project View and Git"}]]]}]
+20:["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/341b1kjo5od6-.js","async":true}]
+21:["$","$L2e",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+8:300
+2d:["$","div",null,{"className":"docs-pager","children":[["$","$L4",null,{"href":"/docs/en/quick-start/","children":[["$","small",null,{"children":["← ","Previous"]}],"Quick start"]}],["$","$L4",null,{"href":"/docs/en/editor/","className":"next","children":[["$","small",null,{"children":["Next"," →"]}],"Manual and Script editor"]}]]}]
+2f:null
+2b:true
+8:C
+2a:0
+f:"$undefined"
+c:"$undefined"
+a:"$undefined"
+7:"$undefined"
+29:"$undefined"
+22:"$undefined"

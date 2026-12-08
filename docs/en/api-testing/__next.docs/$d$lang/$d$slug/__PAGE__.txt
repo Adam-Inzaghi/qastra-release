@@ -1,0 +1,189 @@
+1:"$Sreact.fragment"
+2:"/qastra-release/_next/static/chunks/08mika-44sn50.js"
+3:"/qastra-release/_next/static/chunks/341b1kjo5od6-.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+11:I[68545,["$2","$3"],"default"]
+1c:"ViewportBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"$Sreact.suspense"
+21:I[27201,["$2"],"IconMark"]
+:HL["/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","style"]
+:HL["/qastra-release/qastra-icon.svg","image"]
+:HL["/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","style"]
+8:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"docs","lang":"en","children":[["$","div",null,{"className":"docs-top","children":["$","div",null,{"className":"container docs-topbar","children":[["$","$L4",null,{"href":"/docs/en/","className":"docs-brand","children":"Documentation"}],["$","$L11",null,{"lang":"en","placeholder":"Search the docs…","noResults":"No results for"}],["$","$L4",null,{"className":"docs-lang","href":"/docs/id/api-testing/","hrefLang":"id","children":"Bahasa Indonesia"}]]}]}],["$","div",null,{"className":"container docs-grid","children":[["$","nav",null,{"className":"docs-nav","aria-label":"Documentation","children":[["$","div","Getting started",{"children":[["$","p",null,{"children":"Getting started"}],[["$","$L4","introduction",{"href":"/docs/en/introduction/","children":"Introduction"}],["$","$L4","installation",{"href":"/docs/en/installation/","children":"Installation"}],["$","$L4","quick-start",{"href":"/docs/en/quick-start/","children":"Quick start"}]]]}],"$L12","$L13","$L14","$L15","$L16"]}],"$L17","$L18"]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"api-testing","s":["search.json"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$d","s":"$8"},"c":"$Q10"}]]
+b:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"docs","h":131168,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/2i_86yiuthmuf.css","precedence":"next"}]],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":null,"s":"$8"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/qastra-release/_next/static/chunks/1_xly8w4vy0h7.css","precedence":"next"}],["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"id","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Lewati navigasi"}],["$","header",null,{"className":"header","children":["$","div",null,{"className":"container nav","children":[["$","$L4",null,{"href":"/","className":"logo","aria-label":"QASTRA beranda","children":[["$","img",null,{"src":"/qastra-release/qastra-icon.svg","alt":"","width":"29","height":"29"}],"QASTRA",["$","span",null,{"className":"tag","children":"STUDIO"}]]}],["$","nav",null,{"aria-label":"Navigasi utama","children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/#workflow","children":"Cara kerja"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","$L4",null,{"href":"/how-to-install/","children":"How to install"}]]}],["$","$L4",null,{"className":"button small","href":"/how-to-install/","children":["Download ",["$","span",null,{"children":"↗"}]]}]]}]}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"children":["$","div",null,{"className":"container footer","children":[["$","div",null,{"children":[["$","$L4",null,{"href":"/","className":"logo","children":["QASTRA",["$","span",null,{"className":"brand-accent","children":"."}]]}],["$","p",null,{"children":"Test with Clarity. Ship with Confidence."}]]}],["$","div",null,{"children":[["$","$L4",null,{"href":"/#features","children":"Fitur"}],["$","$L4",null,{"href":"/how-to-install/","children":"Instalasi"}],["$","$L4",null,{"href":"/docs/","children":"Docs"}],["$","a",null,{"href":"https://github.com/Adam-Inzaghi/qastra-release/releases","target":"_blank","rel":"noreferrer","children":"Release notes ↗"}]]}],["$","small",null,{"children":["© ",2026," QASTRA. Built for better testing."]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"API testing · Documentation | QASTRA"}],["$","meta","1",{"name":"description","content":"Test REST and SOAP APIs with reusable request objects, Api.send , and verifications on status, JSON/XML values, headers and timing. API tests do not open a brow"}],["$","link","2",{"rel":"icon","href":"/qastra-release/qastra-icon.svg"}],["$","$L21","3",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$8"}},"a":"$@23","u":"$@24","b":"xfkwW7odok5ZckRFa4QRq"}
+27:I[97367,["$2"],"OutletBoundary"]
+12:["$","div","Building tests",{"children":[["$","p",null,{"children":"Building tests"}],[["$","$L4","projects",{"href":"/docs/en/projects/","children":"Projects"}],["$","$L4","editor",{"href":"/docs/en/editor/","children":"Manual and Script editor"}],["$","$L4","objects",{"href":"/docs/en/objects/","children":"Object Library"}],["$","$L4","profiles",{"href":"/docs/en/profiles/","children":"Profiles and secrets"}],["$","$L4","data-files",{"href":"/docs/en/data-files/","children":"Data Files and data binding"}],["$","$L4","test-groups",{"href":"/docs/en/test-groups/","children":"Test Groups, Collections and Scheduler"}],["$","$L4","helpers-listeners",{"href":"/docs/en/helpers-listeners/","children":"Keyword Helpers and Test Listeners"}]]]}]
+13:["$","div","Running and results",{"children":[["$","p",null,{"children":"Running and results"}],[["$","$L4","running",{"href":"/docs/en/running/","children":"Running tests"}],["$","$L4","results",{"href":"/docs/en/results/","children":"Results and reports"}]]]}]
+14:["$","div","API testing",{"children":[["$","p",null,{"children":"API testing"}],[["$","$L4","api-testing",{"href":"/docs/en/api-testing/","aria-current":"page","children":"API testing"}]]]}]
+15:["$","div","Integrations and tools",{"children":[["$","p",null,{"children":"Integrations and tools"}],[["$","$L4","integrations",{"href":"/docs/en/integrations/","children":"Integrations"}],["$","$L4","extension",{"href":"/docs/en/extension/","children":"Browser extension"}],["$","$L4","cli",{"href":"/docs/en/cli/","children":"Command line (CLI)"}]]]}]
+16:["$","div","Reference",{"children":[["$","p",null,{"children":"Reference"}],[["$","$L4","scripting",{"href":"/docs/en/scripting/","children":"Scripting reference"}],["$","$L4","keywords",{"href":"/docs/en/keywords/","children":"Keyword reference"}],["$","$L4","troubleshooting",{"href":"/docs/en/troubleshooting/","children":"Troubleshooting and FAQ"}]]]}]
+25:T421d,<p>Test REST and SOAP APIs with reusable request objects, <code>Api.send</code>, and verifications on status, JSON/XML values, headers and timing. API tests do not open a browser and can be mixed with web steps in the same test case.</p>
+<h2 id="concepts"><a class="anchor" href="#concepts" aria-hidden="true">#</a>Concepts</h2>
+<div class="table"><table><thead><tr><th>Part</th><th>Location</th><th>Contents</th></tr></thead><tbody><tr><td>API object (Web Service Request)</td><td><code>objects/&lt;folder&gt;/&lt;name&gt;.json</code></td><td>Request template: method, URL, headers, body and variables.</td></tr><tr><td>Profile</td><td><code>profiles/&lt;name&gt;.json</code></td><td>Per-environment values such as <code>baseUrl</code>, user and password.</td></tr><tr><td>Test case</td><td><code>tests/&lt;name&gt;.groovy</code></td><td>Script that sends requests (<code>Api.send</code>) and checks the results.</td></tr></tbody></table></div>
+<pre><code>Api.send('folder/name', [var: value])
+   │  fills ${var} in URL, headers and body
+   ▼
+HTTP request ──► response (status, headers, body, duration)
+   ▼
+Api.verifyStatus(resp, 200)   Api.getValue(resp, 'path')   Check.equal(...)</code></pre>
+<h2 id="create-a-request-in-studio"><a class="anchor" href="#create-a-request-in-studio" aria-hidden="true">#</a>Create a request in Studio</h2>
+<ol><li>Right-click a folder in the <strong>Object Library</strong> → <strong>New Web Service Request…</strong> (or <strong>File → New Web Service Request…</strong>).</li><li>Fill in <strong>Name</strong> (for example <code>users/getUser</code> → <code>objects/users/getUser.json</code>), <strong>Request Type</strong> (<code>RESTful</code>, <code>SOAP 1.1</code>, <code>SOAP 1.2</code>), <strong>Request Method</strong> and <strong>URL</strong> (may contain variables, for example <code>${baseUrl}/users/${id}</code>).</li><li>In the editor:</li></ol>
+<div class="table"><table><thead><tr><th>Section</th><th>Purpose</th></tr></thead><tbody><tr><td>Web Service Request</td><td>Object ID, description, request type, SOAP version, method, URL, SOAPAction (SOAP).</td></tr><tr><td>Variables</td><td><code>${name}</code> variables with <strong>default values</strong>; scripts override them with <code>Api.send('id', [name: 'x'])</code>.</td></tr><tr><td>HTTP Headers</td><td>Name/Value table; values may contain <code>${variables}</code>.</td></tr><tr><td>HTTP Body / SOAP Envelope</td><td>Body text. For SOAP the envelope template is filled in.</td></tr><tr><td>Response</td><td><strong>Send</strong> tries the request without running a test, using the default variables and the active profile.</td></tr></tbody></table></div>
+<ol><li>Save with <code>Ctrl+S</code>. The URL is required.</li></ol>
+<h2 id="api-object-format"><a class="anchor" href="#api-object-format" aria-hidden="true">#</a>API object format</h2>
+<p>API objects are plain JSON files; an object with a <code>url</code> field is an API object.</p>
+<pre><code>{
+  &quot;description&quot;: &quot;Create a post&quot;,
+  &quot;serviceType&quot;: &quot;RESTful&quot;,
+  &quot;method&quot;: &quot;POST&quot;,
+  &quot;url&quot;: &quot;${baseUrl}/posts&quot;,
+  &quot;headers&quot;: [
+    { &quot;name&quot;: &quot;Content-Type&quot;, &quot;value&quot;: &quot;application/json&quot; },
+    { &quot;name&quot;: &quot;Authorization&quot;, &quot;value&quot;: &quot;Bearer ${token}&quot; }
+  ],
+  &quot;body&quot;: &quot;{\&quot;title\&quot;: \&quot;${title}\&quot;, \&quot;userId\&quot;: ${userId}}&quot;,
+  &quot;variables&quot;: { &quot;title&quot;: &quot;default title&quot;, &quot;userId&quot;: &quot;1&quot; }
+}</code></pre>
+<div class="table"><table><thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead><tbody><tr><td><code>url</code></td><td>yes</td><td>May contain <code>${var}</code>, including the query string (<code>?q=${term}</code>).</td></tr><tr><td><code>method</code></td><td>no</td><td>Default <code>GET</code> (<code>POST</code> for SOAP). Cannot be a <code>${var}</code>; change it from the script with <code>setRestRequestMethod</code>.</td></tr><tr><td><code>headers</code></td><td>no</td><td><code>[{&quot;name&quot;: &quot;...&quot;, &quot;value&quot;: &quot;...&quot;}]</code> or <code>{&quot;Name&quot;: &quot;value&quot;}</code>. Values may use <code>${var}</code>.</td></tr><tr><td><code>body</code></td><td>no</td><td>Text with <code>${var}</code>, or a JSON object/array (then <code>Content-Type: application/json</code> is added if missing). GET and HEAD never send a body.</td></tr><tr><td><code>variables</code></td><td>no</td><td><code>{&quot;name&quot;: &quot;default&quot;}</code>. Defaults may reference the profile, for example <code>&quot;${postId}&quot;</code>.</td></tr><tr><td><code>form</code></td><td>no</td><td>multipart/form-data (see <a href="#upload-a-file-multipart">file upload</a>). When present, <code>body</code> is ignored.</td></tr><tr><td><code>serviceType</code>, <code>soapVersion</code>, <code>soapAction</code></td><td>no</td><td><code>&quot;RESTful&quot;</code> or <code>&quot;SOAP&quot;</code>; <code>&quot;1.1&quot;</code> (default) or <code>&quot;1.2&quot;</code>; SOAPAction header for SOAP 1.1.</td></tr></tbody></table></div>
+<h2 id="sending-requests"><a class="anchor" href="#sending-requests" aria-hidden="true">#</a>Sending requests</h2>
+<pre><code>// a. From an API object
+def r = Api.send('posts/getPost')
+
+// b. From an API object with variables (override defaults)
+r = Api.send('posts/getPost', [id: 1])
+
+// c. A direct request without an object; a Map/List body is sent as JSON
+r = Api.send([method: 'POST', url: &quot;${Env.baseUrl}/posts&quot;,
+              headers: ['Content-Type': 'application/json'],
+              body: [title: 'hello', userId: 1]])
+
+// d. A request object you can change first
+def req = Web.obj('general/allVariables', [path: '/posts/1'])
+req.setRestRequestMethod('GET')
+r = Api.send(req)</code></pre>
+<p>Map keys for form (c): <code>method</code>, <code>url</code>, <code>headers</code>, <code>body</code>, <code>form</code>, <code>variables</code>, <code>serviceType</code>, <code>soapVersion</code>, <code>soapAction</code>.</p>
+<h2 id="the-response"><a class="anchor" href="#the-response" aria-hidden="true">#</a>The response</h2>
+<div class="table"><table><thead><tr><th>Property</th><th>Getter</th><th>Contents</th></tr></thead><tbody><tr><td><code>r.statusCode</code></td><td><code>r.getStatusCode()</code></td><td>Status code (number).</td></tr><tr><td><code>r.statusText</code></td><td></td><td>For example <code>OK</code>, <code>Not Found</code>.</td></tr><tr><td><code>r.text</code></td><td><code>r.getResponseText()</code>, <code>r.getResponseBodyContent()</code></td><td>Raw body.</td></tr><tr><td><code>r.headers</code></td><td><code>r.getHeaderFields()</code></td><td>Response headers, <strong>lower-case names</strong>: <code>r.headers['content-type']</code>.</td></tr><tr><td><code>r.elapsedMs</code></td><td><code>r.getElapsedTime()</code></td><td>Duration in ms.</td></tr><tr><td><code>r.method</code>, <code>r.url</code></td><td></td><td>What was actually sent, after <code>${}</code> was filled.</td></tr></tbody></table></div>
+<h2 id="verifying-responses"><a class="anchor" href="#verifying-responses" aria-hidden="true">#</a>Verifying responses</h2>
+<div class="table"><table><thead><tr><th>Keyword</th><th>Checks</th></tr></thead><tbody><tr><td><code>Api.verifyStatus(r, 200)</code></td><td>Status code.</td></tr><tr><td><code>Api.verifyStatusInRange(r, 200, 299)</code></td><td>Status in a range.</td></tr><tr><td><code>Api.json(r)</code></td><td>Body JSON as Map/List (also accepts a String).</td></tr><tr><td><code>Api.getValue(r, 'data.items[0].id')</code></td><td>Value at a JSON/XML path. Fails if the path does not exist.</td></tr><tr><td><code>Api.getText(r, 'path')</code> · <code>Api.count(r, 'path')</code></td><td>Value as text · number of elements at the path.</td></tr><tr><td><code>Api.verifyValue(r, 'path', expected)</code></td><td>Value equals (<code>1 == 1.0</code>).</td></tr><tr><td><code>Api.verifyText(r, 'path', 'text')</code></td><td>Text equals exactly.</td></tr><tr><td><code>Api.verifyCount(r, 'path', n)</code></td><td>Number of elements.</td></tr><tr><td><code>Api.verifyContains(r, 'text'[, regex])</code></td><td>Body contains the text (or matches the regex).</td></tr></tbody></table></div>
+<p>Paths use dots and <code>[n]</code>, optionally starting with <code>$.</code>. XML bodies (including SOAP) are turned into a Map: namespace prefixes are dropped, repeated elements become lists, attributes are written <code>@name</code>, and the content of a SOAP <code>Envelope.Body</code> can be addressed directly (<code>'AddResponse.Result'</code>).</p>
+<pre><code>def r = Api.send('users/getUser', [id: 7])
+Api.verifyStatus(r, 200)
+Api.verifyValue(r, 'id', 7)
+Api.verifyCount(r, 'roles', 2)
+def u = Api.json(r)
+assert u.email.endsWith('@example.com')
+Check.match(r.headers['content-type'], 'application/json.*', true)
+assert r.elapsedMs &lt; 3000 : &quot;too slow: ${r.elapsedMs} ms&quot;</code></pre>
+<h2 id="where-variables-come-from"><a class="anchor" href="#where-variables-come-from" aria-hidden="true">#</a>Where ${variables} come from</h2>
+<p><code>${name}</code> in URL, header values, body, form values and soapAction is filled in this order (the first one found wins):</p>
+<ol><li>Variables from the caller: <code>Api.send('obj', [name: ...])</code> or <code>Web.obj('obj', [name: ...])</code>.</li><li>Defaults in the object's <code>variables</code>.</li><li>The profile / Env (<code>profiles/&lt;profile&gt;.json</code>, <code>Env.set</code>, <code>--set name=value</code>).</li><li>Not found: <code>${name}</code> is sent as is, and you can see it in the log.</li></ol>
+<p><code>${GlobalVariable.x}</code> and <code>${Env.x}</code> mean the same as <code>${x}</code>. A <code>null</code> variable becomes empty text.</p>
+<div class="note"><p>Groovy quotes matter: <code>'${x}'</code> (single quotes) is sent as is and filled by QASTRA from variables/profile; <code>&quot;${x}&quot;</code> (double quotes) is filled by Groovy from script variables before sending.</p></div>
+<h2 id="examples"><a class="anchor" href="#examples" aria-hidden="true">#</a>Examples</h2>
+<h3 id="get-with-path-and-query-parameters"><a class="anchor" href="#get-with-path-and-query-parameters" aria-hidden="true">#</a>GET with path and query parameters</h3>
+<pre><code>def r = Api.send('posts/getPost', [id: 1])        // url: ${baseUrl}/posts/${id}
+Api.verifyStatus(r, 200)
+def s = Api.send([url: &quot;${Env.baseUrl}/products/search?q=phone&amp;limit=5&quot;])
+Check.equal(Api.json(s).products.size(), 5)</code></pre>
+<h3 id="post-put-patch-delete"><a class="anchor" href="#post-put-patch-delete" aria-hidden="true">#</a>POST, PUT, PATCH, DELETE</h3>
+<pre><code>def c = Api.send([method: 'POST', url: &quot;${Env.baseUrl}/items&quot;, body: [name: 'QA item']])
+Api.verifyStatus(c, 201)
+def id = Api.json(c).id
+Api.verifyStatus(Api.send([method: 'PUT', url: &quot;${Env.baseUrl}/items/${id}&quot;, body: [name: 'QA item 2']]), 200)
+Api.verifyStatus(Api.send([method: 'PATCH', url: &quot;${Env.baseUrl}/items/${id}&quot;, body: [name: 'QA item 3']]), 200)
+Api.verifyStatus(Api.send([method: 'DELETE', url: &quot;${Env.baseUrl}/items/${id}&quot;]), 200)
+Api.verifyStatus(Api.send([url: &quot;${Env.baseUrl}/items/${id}&quot;]), 404)   // really deleted</code></pre>
+<p>Build JSON bodies with a Map or <code>JsonOutput.toJson(map)</code>, not by pasting text: values containing quotes or line breaks would break the JSON.</p>
+<h3 id="login-token-authenticated-call"><a class="anchor" href="#login-token-authenticated-call" aria-hidden="true">#</a>Login, token, authenticated call</h3>
+<pre><code>def login = Api.send('auth/login')                 // body uses ${user} and ${password} from the profile
+Api.verifyStatus(login, 200)
+def token = Api.json(login).accessToken
+
+Api.verifyStatus(Api.send('auth/me', [token: token]), 200)   // header: Authorization: Bearer ${token}
+
+Env.set('token', token)                              // or: every object using ${token} is filled from now on
+Api.verifyStatus(Api.send('auth/me'), 200)</code></pre>
+<p>For a fixed API key or Basic auth, store the value in the profile as a secret and use it in a header: <code>&quot;X-Api-Key&quot;: &quot;${apiKey}&quot;</code>.</p>
+<h3 id="negative-tests"><a class="anchor" href="#negative-tests" aria-hidden="true">#</a>Negative tests</h3>
+<pre><code>Api.verifyStatus(Api.send('products/get', [id: 0]), 404)
+def bad = Api.send([method: 'POST', url: &quot;${Env.baseUrl}/auth/login&quot;, body: [username: 'nobody', password: 'wrong']])
+Api.verifyStatus(bad, 400)
+Check.match(Api.json(bad).message, '(?i).*invalid.*', true)</code></pre>
+<h3 id="deep-validation"><a class="anchor" href="#deep-validation" aria-hidden="true">#</a>Deep validation</h3>
+<pre><code>def data = Api.json(Api.send([url: &quot;${Env.baseUrl}/products?limit=10&quot;]))
+Check.equal(data.products.size(), 10)
+assert data.products.every { it.price &gt; 0 } : 'a product has price &lt;= 0'
+def expensive = data.products.findAll { it.price &gt; 100 }.collect { it.title }
+Log.info(&quot;products &gt; 100: ${expensive}&quot;)</code></pre>
+<h3 id="upload-a-file-multipart"><a class="anchor" href="#upload-a-file-multipart" aria-hidden="true">#</a>Upload a file (multipart)</h3>
+<pre><code>{
+  &quot;method&quot;: &quot;POST&quot;,
+  &quot;url&quot;: &quot;${baseUrl}/upload&quot;,
+  &quot;form&quot;: [
+    { &quot;name&quot;: &quot;file&quot;, &quot;value&quot;: &quot;${file}&quot;, &quot;type&quot;: &quot;File&quot; },
+    { &quot;name&quot;: &quot;note&quot;, &quot;value&quot;: &quot;${note}&quot;, &quot;type&quot;: &quot;Text&quot; }
+  ],
+  &quot;variables&quot;: { &quot;file&quot;: &quot;files/sample.txt&quot;, &quot;note&quot;: &quot;uploaded by QASTRA&quot; }
+}</code></pre>
+<pre><code>def up = Api.send('files/upload', [file: 'files/report.pdf'])
+Api.verifyStatus(up, 200)</code></pre>
+<p><code>File</code> paths are relative to the project folder or absolute. The <code>Content-Type</code> header with its boundary is set automatically.</p>
+<h3 id="data-driven-api-test"><a class="anchor" href="#data-driven-api-test" aria-hidden="true">#</a>Data-driven API test</h3>
+<pre><code>def data = findTestData('posts')                     // data/posts.csv: postId, title
+for (int i = 1; i &lt;= data.getRowNumbers(); i++) {
+    def r = Api.send('posts/getPost', [id: data.getValue('postId', i)])
+    Api.verifyStatus(r, 200)
+    Check.equal(Api.json(r).title, data.getValue(2, i))
+}</code></pre>
+<p>Or bind a data file in a Test Group so the test runs once per row: see <a href="/qastra-release/docs/en/data-files/#data-binding-in-a-test-group">Data Files</a>.</p>
+<h3 id="soap"><a class="anchor" href="#soap" aria-hidden="true">#</a>SOAP</h3>
+<pre><code>{
+  &quot;serviceType&quot;: &quot;SOAP&quot;,
+  &quot;soapVersion&quot;: &quot;1.1&quot;,
+  &quot;soapAction&quot;: &quot;http://tempuri.org/Add&quot;,
+  &quot;url&quot;: &quot;${soapUrl}&quot;,
+  &quot;body&quot;: &quot;&lt;?xml version=\&quot;1.0\&quot; encoding=\&quot;utf-8\&quot;?&gt;&lt;soap:Envelope xmlns:soap=\&quot;http://schemas.xmlsoap.org/soap/envelope/\&quot;&gt;&lt;soap:Body&gt;&lt;Add xmlns=\&quot;http://tempuri.org/\&quot;&gt;&lt;intA&gt;${a}&lt;/intA&gt;&lt;intB&gt;${b}&lt;/intB&gt;&lt;/Add&gt;&lt;/soap:Body&gt;&lt;/soap:Envelope&gt;&quot;
+}</code></pre>
+<pre><code>def r = Api.send('soap/add', [a: 2, b: 3])
+Api.verifyStatus(r, 200)
+Api.verifyText(r, 'AddResponse.AddResult', '5')</code></pre>
+<p>SOAP is always POST. SOAP 1.1 sends <code>Content-Type: text/xml; charset=utf-8</code> and <code>SOAPAction</code>; SOAP 1.2 sends <code>Content-Type: application/soap+xml; charset=utf-8</code>. Headers you set yourself are not overwritten.</p>
+<h3 id="continue-after-a-failure"><a class="anchor" href="#continue-after-a-failure" aria-hidden="true">#</a>Continue after a failure</h3>
+<pre><code>def r = Api.send('posts/getPost', [id: 1])
+Api.verifyStatus(r, 200, Fail.CONTINUE)
+Check.equal(Api.json(r).userId, 1, Fail.CONTINUE)
+Check.match(Api.json(r).title, '.+', true, Fail.CONTINUE)
+// every step runs; the test is FAILED if any failed
+
+def h = Api.send('svc/health', [:], Fail.OPTIONAL)   // only a warning; returns null on failure
+if (h == null) Log.info('service not ready, skipped')</code></pre>
+<div class="note"><p><code>try { Api.send(...) } catch (e) { ... }</code> still makes the test FAILED, because the step was already recorded as failed. Use <code>Fail.OPTIONAL</code> when a failure is acceptable.</p></div>
+<h2 id="logs-and-secrets"><a class="anchor" href="#logs-and-secrets" aria-hidden="true">#</a>Logs and secrets</h2>
+<p>Logs and reports record the request, status, duration and part of the response. Secret profile values are masked and the <code>Authorization</code> header is shortened.</p>17:["$","div",null,{"className":"docs-main","children":[["$","article",null,{"className":"docs-content","children":[["$","p",null,{"className":"docs-crumb","children":"API testing"}],["$","h1",null,{"children":"API testing"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$25"}}]]}],"$L26"]}]
+18:["$","aside",null,{"className":"docs-toc","children":[["$","p",null,{"children":"On this page"}],[["$","a","concepts",{"href":"#concepts","children":"Concepts"}],["$","a","create-a-request-in-studio",{"href":"#create-a-request-in-studio","children":"Create a request in Studio"}],["$","a","api-object-format",{"href":"#api-object-format","children":"API object format"}],["$","a","sending-requests",{"href":"#sending-requests","children":"Sending requests"}],["$","a","the-response",{"href":"#the-response","children":"The response"}],["$","a","verifying-responses",{"href":"#verifying-responses","children":"Verifying responses"}],["$","a","where-variables-come-from",{"href":"#where-variables-come-from","children":"Where ${variables} come from"}],["$","a","examples",{"href":"#examples","children":"Examples"}],["$","a","logs-and-secrets",{"href":"#logs-and-secrets","children":"Logs and secrets"}]]]}]
+19:["$","script","script-0",{"src":"/qastra-release/_next/static/chunks/341b1kjo5od6-.js","async":true}]
+1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+8:300
+26:["$","div",null,{"className":"docs-pager","children":[["$","$L4",null,{"href":"/docs/en/results/","children":[["$","small",null,{"children":["← ","Previous"]}],"Results and reports"]}],["$","$L4",null,{"href":"/docs/en/integrations/","className":"next","children":[["$","small",null,{"children":["Next"," →"]}],"Integrations"]}]]}]
+28:null
+24:true
+8:C
+23:0
+f:"$undefined"
+c:"$undefined"
+a:"$undefined"
+7:"$undefined"
+22:"$undefined"
+1b:"$undefined"
